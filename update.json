@@ -1,0 +1,6 @@
+{
+    "version":  "1.1.0",
+    "url":  "https://github.com/sboinsane/leilao-br-releases/releases/download/v1.1.0/LeilaoBR-Setup-1.1.0.exe",
+    "notes":  "Primeira versao com canal de atualizacao automatica embutido (GitHub Releases). Inclui descricoes com alerta de defeito, data e ordenacao por publicacao, IA opcional, licenca offline e instalador Windows.",
+    "publishedAt":  "2026-12-29T04:59:18Z"
+}
