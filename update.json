@@ -1,6 +1,6 @@
 {
-    "version":  "1.1.1",
-    "url":  "https://github.com/sboinsane/leilao-br-releases/releases/download/v1.1.1/LeilaoBR-Setup-1.1.1.exe",
-    "notes":  "Versao de validacao do canal de atualizacao automatica (mesmos recursos da 1.1.0).",
-    "publishedAt":  "2026-12-29T15:48:23Z"
+    "version":  "1.2.0",
+    "url":  "https://github.com/sboinsane/leilao-br-releases/releases/download/v1.2.0/LeilaoBR-Setup-1.2.0.exe",
+    "notes":  "LeilãoBR 1.2.0 — Monitoramento, alertas e negócios\n\nNovidades:\n- Monitoramento de buscas salvas: o app repete a busca sozinho (de 30 min a 24 h) e avisa quando aparece anúncio novo com oportunidade ou quando o preço de um anúncio já visto cai 5% ou mais. Grátis: 0, Profissional: 2, Negócio: 10 monitores. As execuções do monitoramento não consomem sua cota mensal de buscas.\n- Alertas no app (sino no topo com contador e notificação do navegador) e no Telegram usando o seu próprio bot criado no @BotFather, com botão para descobrir o chat e enviar teste.\n- Negócios: acompanhe Contato → Negociando → Comprado → Revendido/Descartado, custo total, taxas, lucro real, margem e ROI, com indicadores e botão de WhatsApp com mensagem pronta para o vendedor.\n- Backup automático diário (guarda os 8 últimos), backup manual, exportação pessoal, backup completo e restauração só para o administrador, e relatório de diagnóstico sem segredos.\n- Atualização obrigatória opcional pelo manifesto (minVersion): quem estiver abaixo da versão mínima é avisado e não roda buscas até atualizar; sem internet o app continua liberado.\n\nInstale por cima da versão anterior: suas contas, buscas, licença, IA, Telegram, monitores, negócios e login do Facebook são mantidos.",
+    "publishedAt":  "2026-12-29T16:46:00Z"
 }
